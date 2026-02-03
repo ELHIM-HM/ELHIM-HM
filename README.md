@@ -1,7 +1,7 @@
 <div align="left">
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Hi,+I'm+Hamza+Elhim!;Full+Stack+Engineer;Cloud+%26+AI+Integrator;Java+%7C+Spring+%7C+React+%7C+AWS" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=200&color=36BCF7&center=true&vCenter=true&width=500&lines=Hi,+I'm+Hamza+Elhim!;Full+Stack+Engineer;Cloud+%26+AI+Integrator;Java+%7C+Spring+%7C+React+%7C+AWS" alt="Typing SVG" />
   </a>
 
   <h3>Building Scalable Cloud Apps & Integrating AI Solutions from Morocco 🇲🇦</h3>
