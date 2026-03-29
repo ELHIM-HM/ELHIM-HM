@@ -19,9 +19,15 @@
 
 ### 👨‍💻 About Me
 
-I am a **Full Stack Engineer** and **Big Data Master's Student** based in **Morocco 🇲🇦**. I specialize in building robust, data-driven applications.
+Hi there 👋, my name is **Elhim Hamza**, an **IC Software Engineer** and Big Data Master's Student based in Morocco 🇲🇦. I specialize in building robust, **data-driven applications**.
 
-While my core expertise lies in **Java Ecosystems** and **System Architecture**, I am actively expanding into **Cloud Computing (AWS)** and **AI Integration** to create the next generation of intelligent software.
+While my core expertise lies in **Java Ecosystems** and **System Design**, I bring an **Agile** mindset to the full software lifecycle. My current engineering focus includes:
+
+- **Operations**: Containerizing with Docker and **automating workflows** via CI/CD pipelines.
+
+- **Reliability**: Implementing deep **system monitoring** for production-grade applications.
+
+- **Innovation**: Expanding into **Cloud Computing** (AWS) and **AI Integration** to build the next generation of intelligent software.
 
 ---
 
