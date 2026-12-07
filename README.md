@@ -1,109 +1,221 @@
-<div align="left">
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=200&color=36BCF7&center=true&vCenter=true&width=500&lines=Hi,+I'm+Hamza+Elhim!;IC+Software+Engineer;Cloud+%26+AI+Integrator;Java+%7C+Spring+%7C+React+%7C+AWS" alt="Typing SVG" />
-  </a>
-
-  <h3>Building Scalable Cloud Apps & Integrating AI Solutions from Morocco 🇲🇦</h3>
-
-  <p>
-    <a href="https://www.linkedin.com/in/hamza-elhim/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-    </a>
-    <a href="mailto:your-email@example.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-    </a>
-  </p>
-
----
-
-### 👨‍💻 About Me
-
-Hi there 👋, my name is **Elhim Hamza**, an **IC Software Engineer** and Big Data Master's Student based in Morocco 🇲🇦. I specialize in building robust, **data-driven applications**.
-
-While my core expertise lies in **Java Ecosystems** and **System Design**, I bring an **Agile** mindset to the full software lifecycle. My current engineering focus includes:
-
-- **Operations**: Containerizing with Docker and **automating workflows** via CI/CD pipelines.
-
-- **Reliability**: Implementing deep **system monitoring** for production-grade applications.
-
-- **Innovation**: Expanding into **Cloud Computing** (AWS) and **AI Integration** to build the next generation of intelligent software.
-
----
-
-### 🛠️ Technical Arsenal
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,py,js,mysql,mongodb,aws,docker" />
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Hi,+I'm+Hamza+Elhim!;Cloud+%26+DevOps+Engineering;Data+Engineering+%26+Analytics;Java+Software+Engineering;AWS+Certified+Cloud+Practitioner" alt="Typing SVG"/>
+  </a>
 
-<table> <tr> <td align="center" valign="top" width="33%"> <img src="https://img.shields.io/badge/BACKEND-121011?style=for-the-badge&logo=spring&logoColor=white" />
+  <h3>Building Reliable Cloud-Native Applications & Data Platforms 🇲🇦</h3>
 
-
-
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white" />
-
-
-<img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=spring-security&logoColor=white" />
-
-
-<img src="https://img.shields.io/badge/Microservices-005571?style=flat-square" />
-
-
-<img src="https://img.shields.io/badge/Java_21_OCP-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> </td> <td align="center" valign="top" width="33%"> <img src="https://img.shields.io/badge/FRONTEND-121011?style=for-the-badge&logo=react&logoColor=white" />
-
-
-
-<img src="https://img.shields.io/badge/React_JS-20232a?style=flat-square&logo=react&logoColor=61DAFB" />
-
-
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-
-
-<img src="https://img.shields.io/badge/Three.js-black?style=flat-square&logo=three.js&logoColor=white" />
-
-
-<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white" /> </td> <td align="center" valign="top" width="33%"> <img src="https://img.shields.io/badge/AI_%26_CLOUD-121011?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-
-
-
-<img src="https://img.shields.io/badge/AWS_Cloud-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" />
-
-
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-
-
-<img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
-
-
-<img src="https://img.shields.io/badge/MongoDB_Cert-47A248?style=flat-square&logo=mongodb&logoColor=white" /> </td> </tr> </table>
+  <p>
+    <a href="https://www.linkedin.com/in/hamza-elhim/">
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    </a>
+    <a href="mailto:elhimhamza7@gmail.com">
+      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    </a>
+    <img src="https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Certification"/>
+  </p>
 
 </div>
 
 ---
 
-### 🏆 Certifications
+## 👨‍💻 About Me
 
-* **Oracle Certified Professional:** Java SE 21 Developer
-* **MongoDB Certified:** Associate Java Developer
-* **OCI 2024:** Certified AI Foundations Associate
-* **Kaggle:** Machine Learning, Pandas, & Data Visualization
+Hi there 👋! I'm **Hamza Elhim**, a final-year Master's student in **Big Data & IoT at ENSAM Casablanca, Morocco**, with a background in Java Software Engineering.
+
+I'm passionate about designing, building, deploying, and operating **secure, scalable, and reliable applications and data platforms**.
+
+My engineering interests lie at the intersection of:
+
+- ☁️ **Cloud Engineering:** Designing scalable AWS architectures and automating infrastructure provisioning.
+
+- ⚙️ **DevOps:** Containerization, CI/CD, infrastructure automation, observability, and operational reliability.
+
+- 📊 **Data Engineering:** Building ETL pipelines, processing batch and streaming data, dimensional modeling, and analytical platforms.
+
+- 💻 **Software Engineering:** Developing maintainable backend systems, REST APIs, and automated tests.
+
+I believe that reliable systems require more than writing code. They require thoughtful architecture, data quality, security, automation, and continuous improvement.
+
+🎯 **Currently seeking a PFE internship starting in February 2027 in Cloud & DevOps, Data Engineering, or Software Engineering.**
 
 ---
 
-#### 🎯 Current Learning Path
-* **Cloud Architecture:** Mastering **AWS** services for scalable deployments.
-* **Frontend Engineering:** Deepening expertise in **Next.js** and **Tailwind CSS**.
-* **Big Data & AI:** Exploring advanced **Machine Learning** integration within the **Spring ecosystem**.
+## 🛠️ Technical Skills
+
+### ☁️ Cloud & DevOps Engineering
+
+<div align="left">
+
+<img src="https://skillicons.dev/icons?i=aws,terraform,docker,linux,git,githubactions" />
+
+<br/>
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+</div>
+
+- **AWS Architecture:** VPC, EC2, ECS, Fargate, RDS, S3, IAM
+- **Infrastructure as Code:** Terraform
+- **Containerization:** Docker
+- **Automation:** CI/CD, Git, Linux
+- **Security:** IAM, least privilege, secrets management
+- **Observability:** CloudWatch, metrics, logging and monitoring
+
+### 📊 Data Engineering
+
+<div align="left">
+
+<img src="https://skillicons.dev/icons?i=python,postgres,mysql,mongodb" />
+
+<br/>
+
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+![AWS Glue](https://img.shields.io/badge/AWS_Glue-FF9900?style=flat-square)
+![Athena](https://img.shields.io/badge/Amazon_Athena-FF9900?style=flat-square)
+![Kinesis](https://img.shields.io/badge/Amazon_Kinesis-FF9900?style=flat-square)
+![Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square)
+
+</div>
+
+- **Data Processing:** Python, SQL, PySpark, ETL and ELT
+- **Data Modeling:** Kimball methodology, star schemas, fact and dimension tables
+- **Batch Processing:** AWS Glue, Spark, S3, Athena
+- **Stream Processing:** Amazon Kinesis, AWS Lambda
+- **Data Storage:** PostgreSQL, MySQL, MongoDB, Parquet
+- **Data Reliability:** Validation, deduplication, incremental loading, idempotency and schema management
+
+### 💻 Software Engineering
+
+<div align="left">
+
+<img src="https://skillicons.dev/icons?i=java,spring,maven,hibernate,react,js" />
+
+<br/>
+
+![Java 21](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white)
+![Testcontainers](https://img.shields.io/badge/Testcontainers-2496ED?style=flat-square)
+
+</div>
+
+- **Backend:** Java 21, Spring Boot, REST APIs, Spring Security
+- **Architecture:** System design, modular architecture, distributed systems
+- **Testing:** Unit testing, integration testing, Testcontainers
+- **Databases:** Relational and NoSQL database design
+- **Frontend:** React, JavaScript, Next.js, Three.js
+- **Methodology:** Agile, Scrum, Git-based collaboration
 
 ---
 
-### 📫 Let's Connect
+## 🚀 Featured Projects
+
+### 1. Collably — Data-Driven Influencer Marketplace
+
+**Three-person team project | In progress**
+
+A B2B marketplace designed to connect brands with relevant influencers and provide data-driven insights into marketing collaboration performance.
+
+**Engineering focus:**
+
+- Batch ETL pipeline using AWS Glue and PySpark.
+- Dimensional modeling for collaboration conversion funnel analysis.
+- Analytical storage on Amazon S3 and SQL analytics with Athena.
+- Creator matching prototype using vector embeddings and pgvector.
+- Proposed event-driven recommendation architecture using Kinesis and Lambda.
+- Spring Boot backend and AWS infrastructure automation using Terraform.
+
+**Technologies:** Java, Spring Boot, PostgreSQL, Python, PySpark, AWS, Terraform, Docker.
+
+---
+
+### 2. Moroccan Financial Document Extraction
+
+**Academic Data Engineering & Applied AI Project**
+
+A Python-based pipeline that transforms scanned Moroccan balance sheets into structured financial data.
+
+**Engineering focus:**
+
+- PDF and image preprocessing.
+- Vision-language model extraction using Gemini and Qwen.
+- Hierarchical JSON schemas and structured outputs.
+- Automated accounting consistency checks.
+- Data quality validation against manually verified reference values.
+
+**Technologies:** Python, JSON Schema, Gemini, Qwen, Transformers.
+
+---
+
+### 3. Digital Geology Platform
+
+**Software Engineering Project — Faculty of Sciences Ben M'Sik**
+
+A digital platform supporting geological specimen management and interactive 3D visualization.
+
+**Engineering focus:**
+
+- Java 21 and Spring Boot REST APIs.
+- MySQL database integration.
+- Role-based access control using Spring Security and JWT.
+- Docker containerization.
+- API documentation with Swagger.
+
+**Technologies:** Java, Spring Boot, MySQL, Docker, React, Three.js.
+
+---
+
+## 🏆 Certifications
+
+- ☁️ **AWS Certified Cloud Practitioner**
+- ☕ **Oracle Certified Professional — Java SE 21 Developer**
+- 🍃 **MongoDB Certified Associate Developer — Java**
+- 🤖 **Oracle Cloud Infrastructure AI Foundations Associate**
+
+### 📚 Professional Training
+
+- **Associate Data Engineer in SQL** — DataCamp
+- **Introduction to Data Engineering** — DeepLearning.AI & AWS, Coursera
+- **Machine Learning, Pandas & Data Visualization** — Kaggle
+
+---
+
+## 🎯 Currently Learning
+
+- **Cloud Architecture:** Advanced AWS architecture and infrastructure design.
+- **DevOps:** Terraform, CI/CD, Kubernetes, observability and automation.
+- **Data Engineering:** Apache Airflow, Spark optimization, Kafka and distributed data processing.
+- **Data Platforms:** Databricks, Delta Lake, Lakehouse and Medallion Architecture.
+- **Engineering Practices:** Reliability, data governance, security and cost optimization.
+
+---
+
+## 📫 Let's Connect
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/hamza-elhim/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+
+  <a href="https://www.linkedin.com/in/hamza-elhim/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
+
   <a href="mailto:elhimhamza7@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
+
+  <br/><br/>
+
+  <i>Continuously learning. Building reliable systems. Turning data into value.</i>
+
 </div>
